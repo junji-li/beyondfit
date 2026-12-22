@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work in your research, please cite the working paper. This is a preliminary working paper and is subject to revision."
+title: "Beyond Fit: Residual Alignment and Bias in Synthetic Difference-in-Differences"
+authors:
+  - family-names: Li
+    given-names: Junji
+repository-code: https://github.com/junji-li/beyondfit
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Li
+      given-names: Junji
+  title: "Beyond Fit: Residual Alignment and Bias in Synthetic Difference-in-Differences"
+  year: 2026
+  notes: Working Paper.
+  url: https://github.com/junji-li/beyondfit
